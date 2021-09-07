@@ -3,9 +3,9 @@
 * src/
     * popup/
         * data/
-            * chapters.ts
+            * `chapters.ts`
 
-# chapter.ts anatomy
+# `chapters.ts` anatomy
 
 ## Country with only one chapter
 ```
