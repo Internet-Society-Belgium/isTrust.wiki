@@ -1,4 +1,4 @@
-# Files anatomy
+# Directory tree
 
 * public/
     * _locales/
@@ -7,3 +7,21 @@
         * fr/
             * messages.json
         * ...
+
+# messages.json anatomy
+
+```
+{
+  "key": {
+    "message": "...",
+    "description": "..."
+  },
+  ...
+}
+```
+
+"key" filed has to remain unchanged
+
+"message" filed is the translation itself
+
+"description" field is informative and only help translator
