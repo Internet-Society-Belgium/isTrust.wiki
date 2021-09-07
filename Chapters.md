@@ -9,6 +9,37 @@
 
 ## chapter.ts anatomy
 
+### Country with only one chapter
 ```
-AAA
+{
+    country: {
+        isoCode: '...',
+    },
+    regions: [
+        {
+            url: '...',
+        },
+    ],
+}
+```
+
+### Country with several chapters
+```
+{
+    country: {
+        isoCode: '...',
+    },
+    regions: [
+        {
+            url: '...',
+            latitude: ...,
+            longitude: ...,
+        },
+        {
+            url: '...',
+            latitude: ...,
+            longitude: ...,
+        },
+    ],
+}
 ```
