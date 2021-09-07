@@ -1,15 +1,13 @@
-# Add a chapter
-
-## Directory tree
+# Directory tree
 
 * src/
     * popup/
         * data/
             * chapters.ts
 
-## chapter.ts anatomy
+# chapter.ts anatomy
 
-### Country with only one chapter
+## Country with only one chapter
 ```
 {
     country: {
@@ -23,7 +21,7 @@
 }
 ```
 
-### Country with several chapters
+## Country with several chapters
 ```
 {
     country: {
