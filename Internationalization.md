@@ -3,12 +3,12 @@
 * public/
     * _locales/
         * en/
-            * messages.json
+            * `messages.json`
         * fr/
-            * messages.json
+            * `messages.json`
         * ...
 
-# messages.json anatomy
+# `messages.json` anatomy
 
 ```
 {
