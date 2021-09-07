@@ -24,4 +24,4 @@
 
 "message" filed is the translation itself
 
-"description" field is optional and only help translator
+"description" field is optional and only helps translators
