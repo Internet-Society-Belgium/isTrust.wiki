@@ -1,9 +1,11 @@
 # Directory tree
 
-* src/
-    * popup/
-        * data/
-            * `chapters.ts`
+```
+src/
+└─ popup/
+   └─ data/
+      └─ chapters.ts
+```
 
 # `chapters.ts` anatomy
 
