@@ -1,12 +1,14 @@
 # Directory tree
 
-* public/
-    * _locales/
-        * en/
-            * `messages.json`
-        * fr/
-            * `messages.json`
-        * ...
+```
+public/
+└─ _locales/
+   ├─ en/
+   │  └─ messages.json
+   ├─ fr/
+   │  └─ messages.json
+   └─ ...
+```
 
 # `messages.json` anatomy
 
