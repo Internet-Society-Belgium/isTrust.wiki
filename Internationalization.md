@@ -10,7 +10,7 @@
 
 # `messages.json` anatomy
 
-```
+```js
 {
   "key": {
     "message": "...",
