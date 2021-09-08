@@ -8,7 +8,7 @@
 # `chapters.ts` anatomy
 
 ## Country with only one chapter
-```
+```js
 {
     country: {
         isoCode: '...',
@@ -22,7 +22,7 @@
 ```
 
 ## Country with several chapters
-```
+```js
 {
     country: {
         isoCode: '...',
