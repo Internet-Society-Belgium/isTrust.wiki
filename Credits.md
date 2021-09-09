@@ -1,0 +1,1 @@
+[Vue Web-Extension Preset](https://github.com/Kocal/vue-web-extension) was partially used as a boilerplate for this project
