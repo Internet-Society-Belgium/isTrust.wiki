@@ -2,12 +2,12 @@
 
 ```
 src/
-└─ popup/
-   └─ data/
-      └─ chapters.ts
+└─ background/
+   └─ chapters/
+      └─ data.ts
 ```
 
-# `chapters.ts` anatomy
+# `data.ts` anatomy
 
 ## Country with only one chapter
 ```js
@@ -43,3 +43,5 @@ src/
     ],
 }
 ```
+
+latitude and longitude can be found on https://www.openstreetmap.org/
