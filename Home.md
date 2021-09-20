@@ -1,1 +1,1 @@
-Welcome to the trest wiki!
+Welcome to the wiki!
